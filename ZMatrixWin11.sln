@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11520.95
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZMatrix", "projects\ZMatrix\ZMatrix.vcxproj", "{731DF1F5-8B17-4E30-BF14-367EB5697B28}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "zsMatrixLib", "projects\zsMatrixLib\zsMatrixLib.vcxproj", "{AA789806-4EEC-4150-8E1E-EE65D5A49A45}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ScreenSaver", "projects\ScreenSaver\ScreenSaver.vcxproj", "{274C6604-3CA7-44A4-A509-95FC90AE9CDD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{731DF1F5-8B17-4E30-BF14-367EB5697B28}.Debug|x64.ActiveCfg = Debug|x64
+		{731DF1F5-8B17-4E30-BF14-367EB5697B28}.Debug|x64.Build.0 = Debug|x64
+		{731DF1F5-8B17-4E30-BF14-367EB5697B28}.Release|x64.ActiveCfg = Release|x64
+		{731DF1F5-8B17-4E30-BF14-367EB5697B28}.Release|x64.Build.0 = Release|x64
+		{AA789806-4EEC-4150-8E1E-EE65D5A49A45}.Debug|x64.ActiveCfg = Debug|x64
+		{AA789806-4EEC-4150-8E1E-EE65D5A49A45}.Debug|x64.Build.0 = Debug|x64
+		{AA789806-4EEC-4150-8E1E-EE65D5A49A45}.Release|x64.ActiveCfg = Release|x64
+		{AA789806-4EEC-4150-8E1E-EE65D5A49A45}.Release|x64.Build.0 = Release|x64
+		{274C6604-3CA7-44A4-A509-95FC90AE9CDD}.Debug|x64.ActiveCfg = Debug|x64
+		{274C6604-3CA7-44A4-A509-95FC90AE9CDD}.Debug|x64.Build.0 = Debug|x64
+		{274C6604-3CA7-44A4-A509-95FC90AE9CDD}.Release|x64.ActiveCfg = Release|x64
+		{274C6604-3CA7-44A4-A509-95FC90AE9CDD}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,33 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.aps
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.tlog
+# Misc
+*.log
+
+# AI agent files — never track (local-only / extension-injected)
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+KILO.md
+.github/copilot-instructions.md
+.cursorrules
+.windsurfrules
+.clinerules
+.codex/
+SESSION_*
